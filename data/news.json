@@ -1,0 +1,110 @@
+{
+  "date": "2026-06-06",
+  "date_thai": "วันเสาร์ที่ 6 มิถุนายน 2569",
+  "updated_at": "2026-06-06T13:30:00+07:00",
+  "generated_by": "Force (Hermes Agent) + Codex Worker",
+  "sources": ["Hacker News", "Google News", "Mastodon"],
+  "mastodon_tags": ["GrumpyMoviesOrPlays", "FensterFreitag", "SiblingASongOrPoem", "VendrediLecture", "WindowFriday"],
+  "news": [
+    {
+      "rank": 1,
+      "category": "GNEWS",
+      "source": "WSB-TV / AsiaOne",
+      "title_en": "Lufthansa Boeing 787-9 nose gear collapses at Frankfurt gate",
+      "thai_title": "เครื่องบิน Lufthansa Boeing 787-9 ขา landing พังที่ gate สนามบิน Frankfurt",
+      "summary_th": "เกิดเมื่อ 4 มิ.ย. เครื่องบิน Lufthansa Boeing 787-9 (อายุ 5 เดือน) เตรียมออกเที่ยวบิน LH450 ไปลอสแอนเจลิส แต่ขา landing หน้าพังกะทันหันที่ gate สนามบิน Frankfurt โชคดีไม่มีผู้โดยสารบนเครื่อง แต่พนักงานต้อนรับ 2 คน + เจ้าหน้าที่ภาคพื้นได้รับบาดเจ็บ กำลังรักษาตัว อยู่ระหว่างสอบสวนสาเหตุ",
+      "url": "https://www.asiaone.com/world/lufthansa-nose-gear-collapse-lh450-dabpq-frankfurt",
+      "published": "2026-06-05T14:00:00Z"
+    },
+    {
+      "rank": 2,
+      "category": "GNEWS",
+      "source": "BBC / Mirror",
+      "title_en": "Anthony Stewart Head (Buffy's Giles) dies at 72",
+      "thai_title": "Anthony Head นักแสดง Buffy เสียชีวิต อายุ 72",
+      "summary_th": "Anthony Head ดาราชาวอังกฤษวัย 72 ปี โด่งดังจากบท Rupert Giles ใน Buffy the Vampire Slayer และ Prime Minister ใน Little Britain เสียชีวิตอย่างสงบจากภาวะแทรกซ้อนของโรคปอดบวม ลูกสาวสองคน (Emily + Daisy Head ที่เป็นนักแสดงเช่นกัน) แถลงข่าว วงการบันเทิงอังกฤษร่วมอาลัย",
+      "url": "https://www.bbc.com/news/articles/cy42428yx8go",
+      "published": "2026-06-05T18:30:00Z"
+    },
+    {
+      "rank": 3,
+      "category": "GNEWS",
+      "source": "CNN",
+      "title_en": "Trump announces promenade connecting Lincoln Memorial to Potomac",
+      "thai_title": "ทรัมป์ประกาศสร้างทางเดิน Lincoln Memorial → Potomac",
+      "summary_th": "ปธน.ทรัมป์แถลงเมื่อ 4 มิ.ย. ว่าจะสร้างทางเดิน promenade เชื่อมอนุสาวรีย์ลินคอล์นไปยังแม่น้ำ Potomac อ้างว่าเป็นการคืนการออกแบบดั้งเดิมก่อนที่ถนนจะตัดผ่าน พร้อมอัปเดตการปรับปรุง Reflecting Pool ใกล้เคียง อาจถูกวิพากษ์วิจารณ์เรื่องเปลี่ยนแปลงอนุสาวรีย์ประวัติศาสตร์",
+      "url": "https://edition.cnn.com/2026/06/04/politics/lincoln-memorial-promenade-trump",
+      "published": "2026-06-04T22:00:00Z"
+    },
+    {
+      "rank": 4,
+      "category": "GNEWS",
+      "source": "KIRO 7 Seattle",
+      "title_en": "Thousands of bees swarm Morgan Wallen stage setup",
+      "thai_title": "ฝูงผึ้งนับพันตัวบุกเวที Morgan Wallen กลางคอนเสิร์ต",
+      "summary_th": "ระหว่างเซ็ตเวทีคอนเสิร์ตของ Morgan Wallen นักร้องคันทรีชื่อดัง ฝูงผึ้งนับพันตัวเกาะอุปกรณ์บนเวที ทีมงานต้องเรียกผู้เชี่ยวชาญมากำจัด คอนเสิร์ตเลื่อนออกไปหลายชั่วโมง ภาพเหตุการณ์กลายเป็นไวรัลบนโซเชียล",
+      "url": "https://www.kiro7.com/news/trending/bees-swarm-morgan-wallen-stage/",
+      "published": "2026-06-05T03:15:00Z"
+    },
+    {
+      "rank": 5,
+      "category": "GNEWS",
+      "source": "Fox News",
+      "title_en": "Popular cruise line announces bikini crackdown at island ports",
+      "thai_title": "สายเรือสำราญดังเข้มงวดชุดบิกินีที่ท่าเรือเกาะ",
+      "summary_th": "สายการเดินเรือสำราญชื่อดังประกาศกฎใหม่ ห้ามผู้โดยสารสวมชุดบิกินีเปลือยมากเกินไปเมื่อลงเกาะท่องเที่ยวยอดนิยม อ้างเหตุผลเคารพวัฒนธรรมท้องถิ่น สร้างความไม่พอใจในโซเชียล นักท่องเที่ยวมองว่าเป็นการจำกัดเสรีภาพ",
+      "url": "https://www.foxnews.com/travel/cruise-line-bikini-crackdown",
+      "published": "2026-06-05T10:00:00Z"
+    },
+    {
+      "rank": 6,
+      "category": "GNEWS",
+      "source": "NewsNation",
+      "title_en": "'Lunch shaming' trend goes viral in US schools",
+      "thai_title": "Lunch Shaming ไวรัล โรงเรียนประทับตราเด็กค้างค่าอาหาร",
+      "summary_th": "โรงเรียนหลายแห่งในสหรัฐฯ ใช้วิธีอายเด็กที่ค้างชำระค่าอาหารกลางวัน เช่น ประทับตราที่มือ แยกอาหาร หรือห้ามเข้าแถว กลายเป็นไวรัลบน TikTok ผู้ปกครองวิพากษ์วิจารณ์ว่าละเมิดศักดิ์ศรีเด็ก หลายรัฐกำลังพิจารณายกเลิกนโยบาย",
+      "url": "https://www.newsnationnow.com/us-news/lunch-shaming/",
+      "published": "2026-06-05T16:45:00Z"
+    },
+    {
+      "rank": 7,
+      "category": "HN",
+      "source": "Ars Technica",
+      "title_en": "S&P 500 rejects SpaceX, also blocking entry for OpenAI and Anthropic",
+      "thai_title": "S&P 500 ปฏิเสธ SpaceX บล็อค OpenAI/Anthropic ด้วย",
+      "summary_th": "S&P Dow Jones ปฏิเสธไม่ให้ SpaceX เข้าดัชนี S&P 500 พร้อมบล็อค OpenAI และ Anthropic ไปด้วย เพราะกฎ S&P ต้องการบริษัทที่เปิดเผยงบการเงิน (IPO) เท่านั้น ทั้ง 3 บริษัทยังเป็นเอกชน แม้มูลค่ารวมสูงกว่าบริษัทในดัชนีหลายแห่งแล้ว",
+      "url": "https://arstechnica.com/tech-policy/2026/06/sp-500-blocks-fast-spacex-entry",
+      "published": "2026-06-06T08:00:00Z"
+    },
+    {
+      "rank": 8,
+      "category": "HN",
+      "source": "OpenAI Help",
+      "title_en": "OpenAI launches 'Lockdown Mode' for high-security environments",
+      "thai_title": "OpenAI เปิดตัว Lockdown Mode สำหรับองค์กรความปลอดภัยสูง",
+      "summary_th": "OpenAI เพิ่มฟีเจอร์ Lockdown Mode ใน ChatGPT สำหรับองค์กรที่ต้องการ security สูง เช่น หน่วยงานรัฐบาล การเงิน หรือ R&D ที่เป็นความลับ จำกัดฟีเจอร์ที่อาจรั่วไหลข้อมูล เช่น ปิด memory, custom GPTs, file uploads และบังคับ data residency",
+      "url": "https://help.openai.com/en/articles/20001061-lockdown-mode",
+      "published": "2026-06-06T06:00:00Z"
+    },
+    {
+      "rank": 9,
+      "category": "HN",
+      "source": "0xkato.xyz",
+      "title_en": "How LLMs Actually Work — 26-min walkthrough of transformer mechanics",
+      "thai_title": "LLM ทำงานยังไง walkthrough 26 นาที ไม่ต้องลงคณิตศาสตร์",
+      "summary_th": "บทความโดย 0xkato อธิบายกลไก LLM ตั้งแต่ต้นจนจบ ครอบคลุม tokenization, embeddings, positional encoding, attention, multi-head attention, feed-forward network ไปจนถึง next token prediction เหมาะสำหรับ developer ที่อยากอ่าน paper LLM แล้วเข้าใจ",
+      "url": "https://www.0xkato.xyz/how-llms-actually-work/",
+      "published": "2026-06-01T00:00:00Z"
+    },
+    {
+      "rank": 10,
+      "category": "HN",
+      "source": "A Collection of Unmitigated Pedantry",
+      "title_en": "Pre-Modern Armies for Worldbuilders — Why they fight",
+      "thai_title": "Pre-Modern Armies for Worldbuilders ทำไมทหารโบราณสู้รบ",
+      "summary_th": "Bret Devereaux นักประวัติศาสตร์ เปิดซีรีส์ใหม่อธิบายว่า pre-industrial armies สะท้อนโครงสร้างสังคมแบบไหน ครอบคลุม 4 ประเด็นหลัก: recruitment, payment, leadership, และ battlefield cohesion มี historical archetypes เป็นตัวอย่าง เหมาะสำหรับ worldbuilder และคนสนใจประวัติศาสตร์",
+      "url": "https://acoup.blog/2026/06/05/collections-pre-modern-armies-for-worldbuilders-part-i-why-they-fight/",
+      "published": "2026-06-05T22:00:00Z"
+    }
+  ]
+}
